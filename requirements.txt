@@ -1,0 +1,10 @@
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+
+# Catatan:
+# - Tkinter dipakai untuk GUI (sudah termasuk di instalasi Python standar
+#   di Windows/Mac; di Linux install lewat package manager, misal:
+#   sudo apt install python3-tk)
+# - PySimpleGUI TIDAK dipakai pada versi UAS ini karena versi gratisnya
+#   sudah ditarik dari PyPI dan versi terbaru berlisensi berbayar.
